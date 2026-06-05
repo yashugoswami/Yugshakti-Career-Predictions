@@ -1,0 +1,6 @@
+StudentId,Realistic,Investigative,Artistic,Social,Enterprising,Conventional,Openness,Conscientiousness,Extraversion,Agreeableness,Neuroticism,VerbalReasoning,NumericalAbility,AbstractReasoning,MechanicalReasoning,SpatialReasoning,DataInterpretation,Discipline,StressHandling,Adaptability,Responsibility,Collaboration,Ethics,ClassName,Gender,District,SchoolType,CompletionTimeMinutes,QuestionsAttempted,QuestionsNotAnswered,MarkedForReviewCount,AutoSubmitted
+STU1000,1,82,23,93,12,39,100,21,26,96,75,33,88,61,59,35,33,31,41,91,32,59,56,9,Other,Pune,Government,37,68,2,6,0
+STU1001,35,68,35,59,40,79,62,41,50,53,11,12,73,11,83,53,45,75,87,23,3,69,48,9,Female,Mumbai,Government,25,63,3,1,0
+STU1002,57,69,55,87,72,47,17,99,59,91,93,77,11,99,18,29,93,94,54,42,7,45,78,9,Other,Mumbai,Private,59,77,15,6,0
+STU1003,40,52,65,2,20,27,73,19,5,1,95,76,0,38,60,21,63,11,94,91,28,39,34,12,Male,Pune,Government,48,52,10,3,0
+STU1004,73,1,48,64,59,62,32,22,12,44,41,99,23,66,27,100,62,100,59,37,45,55,99,9,Male,Mumbai,Private,53,89,2,6,0

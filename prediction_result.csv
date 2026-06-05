@@ -1,0 +1,6 @@
+StudentId,Prediction_1,Confidence_1,Prediction_2,Confidence_2,Prediction_3,Confidence_3
+STU1000,Police Officer,14.5%,Nurse,13.0%,Lawyer,13.0%
+STU1001,Lawyer,13.5%,Farmer,12.5%,Scientist,11.5%
+STU1002,Artist,13.5%,Scientist,13.0%,Nurse,12.0%
+STU1003,Scientist,14.5%,Nurse,13.5%,CA,12.0%
+STU1004,Nurse,19.5%,Software Engineer,18.0%,Artist,12.0%
